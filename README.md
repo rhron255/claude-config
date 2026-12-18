@@ -36,3 +36,4 @@ git checkout -f -B main --track origin/main   # overwrites local settings.json /
 From then on, every session start pulls changes and every reply pushes local edits (commit message `sync from <hostname>`). If a pull conflicts, local files are left untouched and Claude tells you to merge by hand in `~/.claude`.
 
 The sync hook does nothing in a `~/.claude` that isn't a clone, so copying `settings.json` on its own is safe.
+
