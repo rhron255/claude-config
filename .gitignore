@@ -1,0 +1,28 @@
+# Allowlist: ignore everything, then let through only shareable config.
+# Credentials, history, sessions, projects/memory, plugin caches stay local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CLAUDE.md
+!/settings.json
+!/keybindings.json
+!/hooks/
+!/skills/
+!/agents/
+!/commands/
+!/output-styles/
+
+# claude.ai-managed skills (synced by the app itself)
+/skills/synced/
+/skills/.trash/
+
+# never, even inside allowed folders
+.credentials.json
+settings.local.json
+*.local.*
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
