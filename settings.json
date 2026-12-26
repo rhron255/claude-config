@@ -1,5 +1,5 @@
 {
-  "model": "opus",
+  "model": "claude-opus-5-6",
   "hooks": {
     "SessionStart": [
       {
@@ -29,6 +29,7 @@
       }
     ]
   },
+  "enableWorkflows": true,
   "enabledPlugins": {
     "typescript-lsp@claude-plugins-official": true,
     "superpowers@claude-plugins-official": true,
@@ -65,6 +66,5 @@
   "advisorModel": "opus",
   "autoUpdatesChannel": "latest",
   "theme": "dark",
-  "autoCompactEnabled": true,
-  "enableWorkflows": true
+  "autoCompactEnabled": true
 }
