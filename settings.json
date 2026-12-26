@@ -63,7 +63,6 @@
       "effortLevel": "medium"
     }
   },
-  "advisorModel": "opus",
   "autoUpdatesChannel": "latest",
   "theme": "dark",
   "autoCompactEnabled": true
